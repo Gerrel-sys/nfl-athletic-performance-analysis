@@ -1,6 +1,6 @@
-# NFL Athletic Performance Analysis
+# NFL Combine Performance Analysis
 ## Project Overview
-This project analyzes NFL Combine performance data to show how atheltic attributes differentiate across positions.
+Analyzing how combine metrics relate to player position and draft outcomes.
 ### Questions Answered
 1. Which NFL positions have the fastest 40 yard dash times?
 2. Which positions produce the highest vertical jumps?
