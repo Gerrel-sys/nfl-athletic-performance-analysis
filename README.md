@@ -3,9 +3,9 @@
 This project analyzes NFL Combine performance data to show how atheltic attributes differentiate across positions.
 ### Questions Answered
 1. Which NFL positions have the fastest 40 yard dash times?
-2. Which positions have the highest vertical jumps?
-3. Which positions are the most explosive overall?
-4. Does wieght affect 40 yard dash performance?
+2. Which positions produce the highest vertical jumps?
+3. Which combine metrics are most associated earlier draft selection?
+4. How do speed, weight, and explosiveness differ by position?
 ## Tools Used
 - Google Sheets
 - Pivot Tables
